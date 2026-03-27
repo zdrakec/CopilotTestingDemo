@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/CopilotTestingDemo.tests/CopilotTestingDemo.tests.csproj" Id="8b813b9a-d580-41e2-bca5-63cbf9a23bf6" />
+  <Project Path="src/CopilotTestingDemo/CopilotTestingDemo.csproj" Id="834a63fe-6e26-44bb-b307-aabdf0004085" />
+</Solution>
